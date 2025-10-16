@@ -110,7 +110,7 @@ function start() {
       continue;
     }
     createTodoItem(input);
-    createTodoItem(input);
+    
   }
   list();
   stats();
