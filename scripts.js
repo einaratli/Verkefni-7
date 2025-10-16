@@ -105,6 +105,11 @@ function start() {
     if (input === null || input.toLowerCase() === 'q') {
       break;
     }
+    if(input.length===0){
+      alert('Verkefni verður að vera með texta');
+      continue;
+    }
+    createTodoItem(input);
     createTodoItem(input);
   }
   list();
